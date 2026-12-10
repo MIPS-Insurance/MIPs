@@ -1,0 +1,7 @@
+.vscode/
+.env
+cookies.txt
+*.exe
+*.pkg
+storage/
+uploads/
